@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio: aplikacje i strony</title>
+<meta name="claude:search" content="A freelance developer portfolio in Polish with a Russian switch. It shows four web apps, the services offered and how to get in touch. Bright blue header with app cards.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f8;--card:#fff;--ink:#141a33;--blue:#2438d6;--sun:#ffd23f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10142a;--card:#1a2040;--ink:#eef0fb;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#10142a;--card:#1a2040;--ink:#eef0fb;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif}
+header{background:#2438d6;color:#fff;padding:20px}
+.w{max-width:760px;margin:auto}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.2;margin:0 0 12px}
+h1{font-size:clamp(28px,7vw,52px);margin-top:40px}
+h2{font-size:22px;margin-top:40px}h3{font-size:18px}
+button,.btn{font:600 15px "Golos Text",system-ui,sans-serif;border:0;border-radius:30px;padding:10px 18px;cursor:pointer;background:var(--sun);color:#141a33;text-decoration:none;display:inline-block}
+main{padding:0 20px 40px}
+article{background:var(--card);border-radius:18px;padding:20px;margin-bottom:12px;border-left:10px solid var(--c)}
+article p,article h3{margin:0 0 6px}small{opacity:.75}
+li{margin-bottom:8px}
+</style></head><body>
+<header><div class="w"><button id="lang">По-русски</button>
+<h1 data-ru="Делаю приложения и сайты, которыми удобно пользоваться">Tworzę aplikacje i strony, z których wygodnie się korzysta</h1>
+<p data-ru="Dima Kitel, начинающий разработчик. Беру небольшие проекты под ключ.">Dima Kitel, początkujący programista. Realizuję małe projekty od pomysłu do gotowej wersji.</p>
+<p><a class="btn" href="#kontakt" data-ru="Обсудить проект">Porozmawiajmy o projekcie</a></p></div></header>
+<main class="w">
+<h2 data-ru="Примеры моих приложений">Przykłady moich aplikacji</h2>
+<article style="--c:#8b5cf6"><h3>Atelier</h3><p data-ru="Рабочее пространство с искусственным интеллектом: чат для вопросов и идей и AI-помощник по коду в одном месте. Интерфейс на русском.">Przestrzeń pracy ze sztuczną inteligencją: czat do pytań i pomysłów oraz asystent kodu w jednym miejscu. Interfejs po rosyjsku.</p><small>HTML, AI</small></article>
+<article style="--c:#22a06b"><h3>Idealne odżywianie</h3><p data-ru="Приложение, которое помогает следить за питанием. Всё в одном файле, открывается в браузере без установки.">Aplikacja, która pomaga dbać o codzienne odżywianie. Całość w jednym pliku, działa w przeglądarce bez instalacji.</p><small>HTML</small></article>
+<article style="--c:#f59e0b"><h3>Skarbonka</h3><p data-ru="Помогает копить на цель: понятно, сколько уже отложено и сколько осталось.">Pomaga odkładać na wybrany cel: widać, ile już zebrano i ile jeszcze brakuje.</p><small>HTML</small></article>
+<article style="--c:#ef4565"><h3>Life as a Game</h3><p data-ru="Превращает повседневные дела в игру, чтобы было интереснее двигаться к своим целям.">Zamienia codzienne sprawy w grę, dzięki czemu łatwiej i ciekawiej dążyć do celów.</p><small>HTML</small></article>
+<h2 data-ru="Услуги и цены">Usługi i ceny</h2>
+<ul><li><span data-ru="Одностраничный сайт или лендинг">Strona jednostronicowa lub landing page</span><br><strong>300 zł (≈ 68 €)</strong></li>
+<li><span data-ru="Страница со всеми ссылками и контактами">Strona z linkami i kontaktem</span><br><strong>100 zł (≈ 23 €)</strong></li>
+<li><span data-ru="Онлайн-меню или прайс-лист">Menu lub cennik online</span><br><strong>150 zł (≈ 34 €)</strong></li>
+<li><span data-ru="Калькулятор стоимости услуг">Kalkulator wyceny usług</span><br><strong>250 zł (≈ 56 €)</strong></li>
+<li><span data-ru="Мелкие правки сайта и вид на телефоне">Drobne poprawki i wersja na telefon</span><br><strong>150 zł (≈ 34 €)</strong></li>
+</ul>
+<p><small data-ru="Цены за простую базовую версию с одним раундом правок. Евро по курсу NBP 23.12.2026: 4,4388 zł.">Ceny za prostą, podstawową wersję z jedną rundą poprawek. Euro według kursu NBP z 23.12.2026: 4,4388 zł.</small></p>
+<h2 data-ru="Как мы работаем">Jak pracujemy</h2>
+<ol><li data-ru="Вы описываете задачу и присылаете тексты и фото.">Opisujesz zadanie i przesyłasz teksty oraz zdjęcia.</li>
+<li data-ru="Договариваемся о цене и сроке до начала работы.">Ustalamy cenę i termin przed rozpoczęciem pracy.</li>
+<li data-ru="Показываю готовую версию, вношу один раунд правок.">Pokazuję gotową wersję i wprowadzam jedną rundę poprawek.</li></ol>
+<h2 id="kontakt" data-ru="Контакты">Kontakt</h2>
+<p>Dima Kitel<br>E-mail: <a href="mailto:dimakitel11@gmail.com" style="color:inherit">dimakitel11@gmail.com</a><br>Tel.: <a href="tel:+48788432722" style="color:inherit">+48 788 432 722</a></p>
+</main>
+<script>
+let ru=false;const els=[...document.querySelectorAll('[data-ru]')];els.forEach(e=>e.dataset.pl=e.textContent);
+lang.onclick=()=>{ru=!ru;els.forEach(e=>e.textContent=ru?e.dataset.ru:e.dataset.pl);lang.textContent=ru?'Po polsku':'По-русски';document.documentElement.lang=ru?'ru':'pl'};
+</script></body></html>
